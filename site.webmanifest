@@ -1,0 +1,14 @@
+{
+  "name": "Alih Aksara Pallawa",
+  "short_name": "Aksara Pallawa",
+  "description": "Alih aksara Latin ke aksara Pallawa (aksara prasasti Yupa dan Tarumanagara, ditulis dengan kode Unicode Kawi) dan sebaliknya.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f9",
+  "theme_color": "#5b3f8c",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
