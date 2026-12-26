@@ -511,7 +511,6 @@ rep("  $('m-spasi').addEventListener('click', () => setSpasi(true));",
   tombolEjaan.forEach(b => b.addEventListener('click', () => { setEjaan(b.dataset.ejaan); window.lacak?.('ejaan', { ejaan: b.dataset.ejaan }); }));
   window.pilihEjaan = e => { if (e !== window.AksaraPallawa.ejaan) setEjaan(e); };
   setEjaan(ambil('ejaan') === 'sehari' ? 'sehari' : 'ilmiah');""")
-rep("  window.editorAksara = {\n    muat(src, opsi = {}) {", "  window.editorAksara = {\n    segarkan() { gambar(); },\n    muat(src, opsi = {}) {")
 s = s.replace('</body>', ketik.dialog() + '\n' + ketik.skrip('#latin, #g-src') + '\n</body>', 1) if s.count('</body>') == 1 else s
 assert s.count('</body>') == 1, s.count('</body>')
 import motif
