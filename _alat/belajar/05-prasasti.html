@@ -1,0 +1,58 @@
+slug: prasasti
+nama: Membaca prasasti
+label: yūpa
+nama_panjang: Membaca prasasti: Yupa Mulawarman, Ciaruteun, dan seloka Sanskerta
+judul: Membaca Aksara Pallawa: Prasasti Yupa Mulawarman, Ciaruteun, dan Seloka Sanskerta
+deskripsi: Pelajaran 5 belajar aksara Pallawa: membaca petikan prasasti Yupa dari Kutai, prasasti Ciaruteun dari Tarumanagara, serta seloka dharmo rakṣati rakṣitaḥ dan vasudhaiva kuṭumbakam, dengan latihan interaktif. Gratis.
+ajarkan: Membaca prasasti dan seloka dalam aksara Pallawa
+ringkas: Semua pelajaran dipakai sekaligus untuk membaca prasasti Mulawarman, Purnawarman, dan dua seloka terkenal.
+h1: Membaca prasasti
+lead: Sekarang kamu sudah mengenal konsonan, tanda vokal, vokal mandiri, dan pasangan. Saatnya membaca kata-kata dari prasasti tertua di Nusantara.
+=== isi
+  <section>
+    <h2>Nama dan gelar dari prasasti</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Śrī Mūlavarmmā</i></td><td class="aks" data-aks="Śrī Mūlavarmmā"></td><td>Sang Mulawarman, raja Kutai di prasasti Yupa.</td></tr>
+        <tr><td><i>kuṇḍuṅga</i></td><td class="aks" data-aks="kuṇḍuṅga"></td><td>Kundungga, kakek Mulawarman.</td></tr>
+        <tr><td><i>pūrṇṇavarmman</i></td><td class="aks" data-aks="pūrṇṇavarmman"></td><td>Purnawarman, raja Tarumanagara di prasasti Ciaruteun.</td></tr>
+        <tr><td><i>yūpa</i></td><td class="aks" data-aks="yūpa"></td><td>Tugu batu peringatan kurban; nama prasasti Kutai.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Petikan dan seloka</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Śrī mūlavarmmā rājendro</i></td><td class="aks" data-aks="Śrī mūlavarmmā rājendro"></td><td>Sang Mulawarman, raja yang mulia (prasasti Yupa).</td></tr>
+        <tr><td><i>viṣṇor iva padadvayam</i></td><td class="aks" data-aks="viṣṇor iva padadvayam"></td><td>Sepasang telapak kaki seperti kaki Dewa Wisnu (prasasti Ciaruteun).</td></tr>
+        <tr><td><i>dharmo rakṣati rakṣitaḥ</i></td><td class="aks" data-aks="dharmo rakṣati rakṣitaḥ"></td><td>Kebenaran melindungi siapa yang menjaganya.</td></tr>
+        <tr><td><i>vasudhaiva kuṭumbakam</i></td><td class="aks" data-aks="vasudhaiva kuṭumbakam"></td><td>Seluruh dunia adalah satu keluarga.</td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><b>Tanpa spasi.</b> Di prasasti, kata-kata ditulis bersambung tanpa spasi. Di sini spasi tetap dipakai supaya mudah dibaca. Petikan lengkap ada di bagian <a href="../../#kutipan">Kutipan</a>.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Apa artinya?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Selesai!</b> Kamu sudah mengenal semua bagian aksara Pallawa. Sekarang tulis namamu sendiri, lalu jadikan gambar.</p>
+      <a class="tombol" href="../../#alat">Buka alat alih aksara →</a>
+    </div>
+  </section>
+=== skrip
+  const FRASA = [['Śrī Mūlavarmmā', 'Sang Mulawarman'], ['kuṇḍuṅga', 'Kundungga, kakek Mulawarman'], ['pūrṇṇavarmman', 'Purnawarman, raja Tarumanagara'], ['yūpa', 'tugu peringatan kurban'],
+    ['dharmo rakṣati rakṣitaḥ', 'kebenaran melindungi yang menjaganya'], ['vasudhaiva kuṭumbakam', 'seluruh dunia satu keluarga'], ['viṣṇor iva', 'seperti Wisnu']];
+  const ubah = kit.ubahPola(/ai|[aāiīuūeo]/, ['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'o']);
+  kit.kata(document.getElementById('baca'), FRASA, { ubah });
+  kit.arti(document.getElementById('arti'), FRASA.filter(f => f[0] !== 'viṣṇor iva'), { jumlah: 5 });
+  kit.kata(document.getElementById('tulis'), FRASA, { mode: 'tulis', ubah });

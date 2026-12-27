@@ -1,0 +1,57 @@
+slug: svara
+nama: Vokal mandiri dan tanda akhir
+label: ādi
+nama_panjang: Vokal mandiri (svara), anusvara ṁ, visarga ḥ, dan virama
+judul: Vokal Mandiri Aksara Pallawa, Anusvara, Visarga, dan Virama
+deskripsi: Pelajaran 3 belajar aksara Pallawa: vokal mandiri (svara) untuk vokal di awal kata, anusvara ṁ, visarga ḥ, virama untuk konsonan mati di akhir, contoh dari prasasti, dan latihan interaktif. Gratis.
+ajarkan: Vokal mandiri, anusvara, visarga, dan virama aksara Pallawa
+ringkas: Huruf vokal untuk awal kata seperti <i>ādi</i> dan <i>eka</i>, tanda <i>ṁ</i> dan <i>ḥ</i>, serta virama untuk konsonan di akhir.
+h1: Vokal mandiri dan tanda akhir
+lead: Tanda vokal selalu menempel pada konsonan. Untuk vokal yang berdiri sendiri, misalnya di awal kata, Pallawa punya <b>vokal mandiri</b> (<i>svara</i>). Pelajaran ini juga membahas tiga tanda penutup: <b>anusvara</b>, <b>visarga</b>, dan <b>virama</b>.
+=== isi
+  <section>
+    <h2>Vokal mandiri</h2>
+    <div class="ngalagena lima">
+      <div class="ng"><span class="aks" data-aks="a"></span><b>a</b></div><div class="ng"><span class="aks" data-aks="ā"></span><b>ā</b></div><div class="ng"><span class="aks" data-aks="i"></span><b>i</b></div><div class="ng"><span class="aks" data-aks="ī"></span><b>ī</b></div><div class="ng"><span class="aks" data-aks="u"></span><b>u</b></div>
+      <div class="ng"><span class="aks" data-aks="ū"></span><b>ū</b></div><div class="ng"><span class="aks" data-aks="e"></span><b>e</b></div><div class="ng"><span class="aks" data-aks="ai"></span><b>ai</b></div><div class="ng"><span class="aks" data-aks="o"></span><b>o</b></div>
+    </div>
+    <div class="kata-baris">
+      <span class="kata" data-w="ādi"><i><mark>ā</mark>di</i><small>awal</small></span>
+      <span class="kata" data-w="eka"><i><mark>e</mark>ka</i><small>satu</small></span>
+      <span class="kata" data-w="indra"><i><mark>i</mark>ndra</i><small>dewa Indra</small></span>
+      <span class="kata" data-w="iva"><i><mark>i</mark>va</i><small>seperti</small></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Anusvara, visarga, dan virama</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Tanda</th></tr></thead>
+      <tbody>
+        <tr><td><i>yaṁ</i></td><td class="aks" data-aks="yaṁ"></td><td><b>anusvara</b> <i>ṁ</i>: bunyi sengau di akhir suku kata, titik di atas</td></tr>
+        <tr><td><i>śrīmataḥ</i></td><td class="aks" data-aks="śrīmataḥ"></td><td><b>visarga</b> <i>ḥ</i>: hembusan <i>h</i> di akhir suku kata</td></tr>
+        <tr><td><i>kuṭumbakam</i></td><td class="aks" data-aks="kuṭumbakam"></td><td><b>virama</b>: mematikan konsonan terakhir, di sini <i>m</i></td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><b>Virama jarang di tengah kata.</b> Di tengah kata, konsonan mati ditulis sebagai pasangan di bawah huruf berikutnya (Pelajaran 4). Virama biasanya hanya muncul di akhir kalimat atau seloka.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="kenal"><div class="latihan-kepala"><h3>1 · Vokal apa ini?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>2 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>eka</i>, <i>ādi</i>, atau <i>śrīmataḥ</i> di alat. Ketik <i>.h</i> untuk ḥ dan <i>.m</i> untuk ṁ.</p>
+      <a class="tombol" href="../../?teks=%C4%81di#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  kit.huruf(document.getElementById('kenal'), ['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'ai', 'o'], { jumlah: 8, ket: 'Vokal mandiri ini dibaca…' });
+  const KATA = [['ādi', 'awal'], ['eka', 'satu'], ['iva', 'seperti'], ['ati', 'sangat'], ['upa', 'dekat'], ['yaṁ', 'ini'], ['śrīmataḥ', 'yang mulia'], ['kuṭumbakam', 'keluarga'], ['nāmaḥ', 'nama'], ['devaḥ', 'dewa'], ['ojas', 'kekuatan'], ['oṁ']];
+  const ubah = kit.ubahPola(/[ṁḥ]$|[aāiīuūeo]/, ['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'o', 'ṁ', 'ḥ']);
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });

@@ -1,0 +1,24 @@
+slug: pallawa
+nama: Pallawa
+sebut: aksara Pallawa
+lang: sa-Kawi
+menu_anchor: kutipan
+menu_nama: Kutipan
+kredit: Aksara Pallawa ditampilkan dengan font <a href="NAIK/fonts/Yupa-Regular.ttf">Yupa</a> buatan sendiri (SIL Open Font License 1.1), dengan kode Unicode Kawi.
+kicker: pallawa
+kicker_pelajaran: ka kha ga
+terima: Terima kasih
+uraian: tiap suku kata
+h1: Belajar aksara <i>Pallawa</i>
+lead: Aksara prasasti Yupa dan Tarumanagara, yang tertua di Nusantara. Dari mengenal <i>ka kha ga gha ṅa</i> sampai membaca prasasti Mulawarman.
+judul: Belajar Aksara Pallawa dari Dasar: Huruf, Tanda Vokal, Pasangan, dan Membaca Prasasti Yupa
+deskripsi: Belajar membaca dan menulis aksara Pallawa dari dasar: konsonan dalam urutan Sanskerta, tanda vokal pendek dan panjang, vokal mandiri, anusvara dan visarga, pasangan, sampai membaca prasasti Yupa dan Ciaruteun. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis aksara Pallawa, aksara prasasti tertua di Nusantara, dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis aksara Pallawa: konsonan dalam urutan Sanskerta, tanda vokal, vokal mandiri, anusvara, visarga, virama, pasangan, sampai membaca prasasti Yupa dari Kutai dan prasasti Ciaruteun dari Tarumanagara, dengan latihan interaktif.
+=== isi
+    <p><b>Aksara Pallawa</b> adalah aksara turunan Brahmi yang berkembang di India Selatan pada masa Dinasti Pallawa, kira-kira abad ke-4 sampai ke-9. Aksara inilah yang tertua tercatat di Nusantara: tujuh prasasti <i>Yupa</i> dari Kutai (sekitar abad ke-5) dan prasasti Tarumanagara seperti Ciaruteun ditulis dengan aksara Pallawa dalam bahasa Sanskerta. Dari Pallawa lahir aksara <a href="../../kawi/">Kawi</a>, lalu <a href="../../jawa/">Jawa</a>, <a href="../../bali/">Bali</a>, <a href="../../sunda/">Sunda</a>, dan aksara Nusantara lain.</p>
+    <p>Aksara Pallawa bersifat <b>silabis</b>: setiap konsonan sudah berbunyi <i>a</i>. Vokal lain ditulis dengan <b>tanda vokal</b>, konsonan rangkap dengan <b>pasangan</b> yang ditumpuk di bawah, dan vokal di awal kata dengan <b>vokal mandiri</b>.</p>
+    <div class="catatan">
+      <p><b>Tentang ejaan.</b> Karena prasastinya berbahasa Sanskerta, pelajaran ini memakai ejaan ilmiah (IAST) seperti di terjemahan prasasti: <i>ā ī ū</i> untuk vokal panjang, <i>ṅ ñ ṭ ḍ ṇ ś ṣ</i> untuk konsonan khusus, dan <i>e</i> untuk e taling. Di alat, huruf ini bisa diketik dengan mudah: <i>aa</i> → ā, <i>ng</i> → ṅ, <i>ny</i> → ñ, <i>sh</i> → ś, <i>.t .d .n .s</i> → ṭ ḍ ṇ ṣ.</p>
+      <p><b>Tentang font.</b> Pallawa belum ada di Unicode, jadi situs ini menulisnya dengan kode Unicode Kawi, aksara turunannya. Font Yupa menampilkan kode itu dengan bentuk Pallawa. Di tempat lain, teks yang disalin tampil sebagai aksara Kawi.</p>
+    </div>

@@ -1,0 +1,63 @@
+slug: tanda-vokal
+nama: Tanda vokal
+label: kā ki ku
+nama_panjang: Tanda vokal Pallawa: ā, i, ī, u, ū, e, ai, o
+judul: Tanda Vokal Aksara Pallawa: Vokal Pendek dan Panjang, e, ai, o
+deskripsi: Pelajaran 2 belajar aksara Pallawa: tanda vokal ā, i, ī, u, ū, e, ai, dan o, beda vokal pendek dan panjang, tanda yang ditulis di depan huruf, contoh kata Sanskerta, dan latihan interaktif. Gratis.
+ajarkan: Tanda vokal aksara Pallawa
+ringkas: Tanda untuk <i>ā, i, ī, u, ū, e, ai,</i> dan <i>o</i>, termasuk beda vokal pendek dan panjang.
+h1: Tanda vokal
+lead: Untuk mengganti bunyi <i>a</i>, konsonan diberi <b>tanda vokal</b>. Sanskerta membedakan vokal <b>pendek</b> dan <b>panjang</b>, jadi <i>i</i> dan <i>ī</i> punya tanda yang berbeda.
+=== isi
+  <section>
+    <h2>Delapan tanda vokal</h2>
+    <p>Semua contoh memakai huruf <i>ka</i>. Nama dalam kurung adalah nama tandanya di aksara Kawi dan Jawa, keturunan Pallawa.</p>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Letak tanda</th></tr></thead>
+      <tbody>
+        <tr><td><i>kā</i></td><td class="aks" data-aks="kā"></td><td>ā panjang, di kanan (<i>tarung</i>)</td></tr>
+        <tr><td><i>ki</i></td><td class="aks" data-aks="ki"></td><td>i pendek, di atas (<i>wulu</i>)</td></tr>
+        <tr><td><i>kī</i></td><td class="aks" data-aks="kī"></td><td>ī panjang, di atas (<i>wulu dirgha</i>)</td></tr>
+        <tr><td><i>ku</i></td><td class="aks" data-aks="ku"></td><td>u pendek, di bawah (<i>suku</i>)</td></tr>
+        <tr><td><i>kū</i></td><td class="aks" data-aks="kū"></td><td>ū panjang, di bawah (<i>suku dirgha</i>)</td></tr>
+        <tr><td><i>ke</i></td><td class="aks" data-aks="ke"></td><td>e, di depan huruf (<i>taling</i>)</td></tr>
+        <tr><td><i>kai</i></td><td class="aks" data-aks="kai"></td><td>ai, di depan huruf</td></tr>
+        <tr><td><i>ko</i></td><td class="aks" data-aks="ko"></td><td>o = tanda e di depan + tanda ā di belakang</td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><b>Ditulis di depan, dibaca sesudah.</b> Tanda <i>e</i>, <i>ai</i>, dan <i>o</i> ditulis di kiri huruf, tetapi tetap dibaca sesudah konsonannya: <span class="aks" data-aks="ke"></span> dibaca <i>ke</i>, bukan <i>ek</i>.</p></div>
+  </section>
+
+  <section>
+    <h2>Contoh kata</h2>
+    <div class="kata-baris">
+      <span class="kata" data-w="rāja"><i>rāja</i><small>raja</small></span>
+      <span class="kata" data-w="deva"><i>deva</i><small>dewa</small></span>
+      <span class="kata" data-w="yūpa"><i>yūpa</i><small>tugu kurban</small></span>
+      <span class="kata" data-w="guru"><i>guru</i></span>
+      <span class="kata" data-w="vīra"><i>vīra</i><small>pahlawan</small></span>
+      <span class="kata" data-w="loka"><i>loka</i><small>dunia</small></span>
+    </div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="suku"><div class="latihan-kepala"><h3>1 · Suku kata apa ini?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>2 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>deva rāja</i> di alat. Ketik <i>aa</i> untuk ā.</p>
+      <a class="tombol" href="../../?teks=deva%20r%C4%81ja#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const V = ['ā', 'i', 'ī', 'u', 'ū', 'e', 'ai', 'o'], K = ['k', 'g', 'c', 'j', 't', 'd', 'n', 'p', 'b', 'm', 'y', 'r', 'l', 'v', 's', 'h'];
+  kit.tanya(document.getElementById('suku'), K.flatMap(k => V.map(v => [k + v, `<i>${k + v}</i>`, ['a', ...V].filter(x => x !== v).map(x => `<i>${k + x}</i>`), `Dibaca ${k + v}`])),
+    { jumlah: 10, ket: 'Suku kata ini dibaca…' });
+  const KATA = [['rāja', 'raja'], ['deva', 'dewa'], ['yūpa', 'tugu kurban'], 'guru', ['vīra', 'pahlawan'], ['loka', 'dunia'], ['devī', 'dewi'], ['nīla', 'biru'], ['mūla', 'akar'], ['megha', 'awan'], ['jīva', 'hidup'], ['vāyu', 'angin'], ['bhūmi', 'bumi'], ['nāga', 'naga']];
+  const ubah = kit.ubahPola(/ai|[aāiīuūeo]/, ['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'o']);
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });
